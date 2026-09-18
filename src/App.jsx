@@ -1,12 +1,13 @@
 import React from 'react'
+import Body from './components/Body';
 import './index.css'
 
 function App() {
   return (
     <div>
-      <h1 className="text-3xl font-bold underline bg-yellow-400" >hello i am ashish</h1>
-      
+      <Body/>
     </div>
+
   )
 }
 
