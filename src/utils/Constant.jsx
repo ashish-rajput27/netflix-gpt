@@ -13,3 +13,4 @@ export const User_Avtar = "https://i.pinimg.com/736x/5b/50/e7/5b50e75d07c726d36f
   },
 };
  
+export const IMG_CDN_URL = "https://image.tmdb.org/t/p/w500";
