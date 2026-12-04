@@ -8,13 +8,13 @@ function SecondaryConatiner() {
     <div className=" bg-black">
       <div className="-mt-70 pl-12 relative z-20">
         <MovieList title={" Now Playing "} movies={movies.NowPlayingMovies} />
-        <MovieList title={" Trending"} movies={movies.NowPlayingMovies} />
+        <MovieList title={" Trending"} movies={movies.TrandingMovies} />
         <MovieList title={" Popular "} movies={movies.PopularMovies} />
         <MovieList
           title={"Upcoming Movies "}
-          movies={movies.NowPlayingMovies}
+          movies={movies.UpcomingMovies}
         />
-        <MovieList title={" Horor "} movies={movies.NowPlayingMovies} />
+        <MovieList title={" Horror "} movies={movies.HorrorMovies} />
       </div>
     </div>
   );
